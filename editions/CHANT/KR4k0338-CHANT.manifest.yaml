@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR4k0338/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4k0338/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 晉紀一卷
+  identifiers:
+    krp: KR4k0338
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0338.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0338_001-CHANT.yaml, hash: 'sha256:1d844a7a97d7f63c16b93ac101f3703bef288c55a9ace98f187ac4a5efbec7f2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0338_001-CHANT.markers.yaml, hash: 'sha256:93c52c40f91d5825a90071967ebcb1f37eb141be2e22affdbcb51ece837c48fc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0338_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 3151
+  label: 鄧粲晉紀
+  type: section
+  level: 1
+hash: sha256:986016c26cb9e4fed0c871c5d5af8c3a1c196c849d428863354f906bba85fc94

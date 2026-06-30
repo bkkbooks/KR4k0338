@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR4k0338/v1
+canonical_location: https://kanripo.org/bkk/KR4k0338/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 晉紀一卷
+  identifiers:
+    krp: KR4k0338
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0338.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0338_001.yaml, hash: 'sha256:89793e3e12ce81dcf8249170d005b590e2e64bf824777796563984b1bdb7ee18'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0338_001.markers.yaml, hash: 'sha256:eb69066fe3e50d1de1093b0931e3ffa8f4f275ac4214f0d30b9706b001d9bd11'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0338_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 3151
+  label: 鄧粲晉紀
+  type: section
+  level: 1
+hash: sha256:e8c030a757a29ba66a9cc44a380f54104c201412f7bf44449a2d92a6ee80f07a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
