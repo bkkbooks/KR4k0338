@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 1, filename: KR4k0338_001.yaml, hash: 'sha256:3dff2b2ae8f594951314204c1dfac27b36bd51047f2ce93161a1087cfb996fa1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0338_001.markers.yaml, hash: 'sha256:3f765fc43ab09785db26e3338e9b06ebd88777d4d563de0c37f76a2da0989a98'}
+  - {seq: 1, role: markers, filename: assets/KR4k0338_001.markers.yaml, hash: 'sha256:c2e1195429bbd00fc34f51a91dcb87054187dbead496b5263b80d001b17ff6cc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,7 @@ table_of_contents:
   label: 鄧粲晉紀
   type: section
   level: 1
-hash: sha256:a61371ef48d8aad9934973b595f0f172804818800dfc68296dbe7c29d54d5692
+hash: sha256:c08cae0217c1fea6848bfd2ad9b17f231de93555cfaa6efd89a4053bede8852d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

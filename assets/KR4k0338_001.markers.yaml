@@ -802,6 +802,7 @@ markers:
   - {type: 'tls:seg', offset: 1388, content: '', id: KR4k0338_CHANT_001-20a.1}
   - {type: 'tls:seg', offset: 1388, content: '', id: KR4k0338_CHANT_001-20a.2}
   - {type: punctuation, offset: 1390, content: (, id: KR4k0338_CHANT_001-bkkpn380}
+  - {type: voice, offset: 1390, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1391, content: ), id: KR4k0338_CHANT_001-bkkpn381}
   - {type: xml-element, offset: 1391, content: '', id: KR4k0338_CHANT_001-bkkxmlele84, name: p, role: close}
   - {type: xml-element, offset: 1391, content: '', id: KR4k0338_CHANT_001-bkkxmlele85, name: p, role: open}
@@ -958,6 +959,7 @@ markers:
   - {type: 'tls:seg', offset: 1659, content: '', id: KR4k0338_CHANT_001-23a.1}
   - {type: 'tls:seg', offset: 1659, content: '', id: KR4k0338_CHANT_001-23a.2}
   - {type: punctuation, offset: 1661, content: (, id: KR4k0338_CHANT_001-bkkpn456}
+  - {type: voice, offset: 1661, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 1662, content: ), id: KR4k0338_CHANT_001-bkkpn457}
   - {type: xml-element, offset: 1662, content: '', id: KR4k0338_CHANT_001-bkkxmlele96, name: p, role: close}
   - {type: xml-element, offset: 1662, content: '', id: KR4k0338_CHANT_001-bkkxmlele97, name: p, role: open}
@@ -1118,6 +1120,7 @@ markers:
   - {type: 'tls:seg', offset: 1917, content: '', id: KR4k0338_CHANT_001-27a.1}
   - {type: 'tls:seg', offset: 1917, content: '', id: KR4k0338_CHANT_001-27a.2}
   - {type: punctuation, offset: 1919, content: (, id: KR4k0338_CHANT_001-bkkpn543}
+  - {type: voice, offset: 1919, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1920, content: ), id: KR4k0338_CHANT_001-bkkpn544}
   - {type: xml-element, offset: 1920, content: '', id: KR4k0338_CHANT_001-bkkxmlele110, name: p, role: close}
   - {type: xml-element, offset: 1920, content: '', id: KR4k0338_CHANT_001-bkkxmlele111, name: p, role: open}
@@ -1808,4 +1811,4 @@ markers:
   - {type: punctuation, offset: 3151, content: 。, id: KR4k0338_CHANT_001-bkkpn896}
   - {type: xml-element, offset: 3151, content: '', id: KR4k0338_CHANT_001-bkkxmlele178, name: p, role: close}
   back: []
-hash: sha256:3f765fc43ab09785db26e3338e9b06ebd88777d4d563de0c37f76a2da0989a98
+hash: sha256:c2e1195429bbd00fc34f51a91dcb87054187dbead496b5263b80d001b17ff6cc
